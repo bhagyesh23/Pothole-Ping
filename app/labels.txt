@@ -1,0 +1,3 @@
+0 Pothole
+1 Normal_road
+2 Garbage
