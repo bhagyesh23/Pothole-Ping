@@ -1,0 +1,6 @@
+venv/
+raw_garbage/
+data/
+final_dataset/
+__pycache__/
+*.pyc
